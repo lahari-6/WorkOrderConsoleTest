@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="../WorkOrderApp.Core/WorkOrderApp.Core.csproj" Id="822abead-5da3-4111-bc6e-8fcdbead147b" />
+  <Project Path="../WorkOrderApp.WcfService/WorkOrderApp.WcfService.csproj" Id="7459d84a-6c00-40d4-a725-88adb083ada1" />
+  <Project Path="../WorkOrderApp.WebAPI/WorkOrderApp.WebAPI.csproj" Id="e4a9b51e-1a80-4763-a88b-5228eb634e76" />
+  <Project Path="../WorkOrderApp.WebForms/WorkOrderApp.WebForms.csproj" Id="0af15c97-bb11-47f1-8a68-81ec8723a566" />
+  <Project Path="WorkOrderConsoleTest.csproj" Id="4a8cc08b-dd63-43f0-a9b9-9dfe439fe5c0" />
+</Solution>
